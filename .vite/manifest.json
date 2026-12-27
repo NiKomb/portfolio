@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-hotQ0fJv.js",
+    "file": "assets/index-CXm7IUUh.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -8,7 +8,7 @@
       "src/effects/rocket-shot/ground-slam.ts"
     ],
     "css": [
-      "assets/index-BYxd0u-n.css"
+      "assets/index-Cunuhj7i.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -31,18 +31,17 @@
       "assets/dns-interview-memory-Cf7JFlQi.webp",
       "assets/dns-interview-comparison-list-g0I6Ncqn.mp4",
       "assets/dns-interview-comparison-list-Dd40-NIM.webp",
-      "assets/dns-prioritization-evidence-full-EE3qLeG0.webp",
       "assets/dns-competitor-citilink-gULIEu2v.webp",
       "assets/dns-competitor-regard-D2jgU783.webp",
       "assets/dns-competitor-xcore-DPJKEHeC.webp",
       "assets/dns-compare-before-ByLaU45k.webp",
-      "assets/dns-compare-select-DOdWwoVk.webp",
-      "assets/dns-compare-table-B0802IVK.webp",
-      "assets/dns-compare-table-expanded-DscchlaJ.webp",
-      "assets/dns-product-card-comparison-C5U4xu-u.webp",
+      "assets/dns-compare-select-D7_6OV1y.webp",
+      "assets/dns-compare-table-Dfhy9Hxq.webp",
+      "assets/dns-compare-table-expanded-CQN2BPKY.webp",
+      "assets/dns-product-card-comparison-DHnBbRoD.webp",
       "assets/dns-filter-panel-comparison-D4eCJB-I.png",
       "assets/dns-catalog-articles-before-BP-ggdlu.webp",
-      "assets/dns-catalog-articles-after-DzgkM_Zs.webp",
+      "assets/dns-catalog-articles-after-De2bdDr-.webp",
       "assets/dns-catalog-articles-detail-DhO2YGhr.png",
       "assets/dns-article-panel-before-Bmh1aUWm.webp",
       "assets/dns-article-panel-after-D1ZTjZje.webp",
@@ -55,31 +54,31 @@
       "assets/dns-processor-scenario-BXstw0U1.webp",
       "assets/dns-quick-choice-BcL8vckZ.webp",
       "assets/dns-build-recommended-articles-B8m301l_.webp",
-      "assets/vi-case-pickup-after-DkNNb4q7.webp",
-      "assets/vi-case-courier-cover-B-bfMx-o.webp",
-      "assets/vi-case-carrier-DMF_EQZF.webp",
-      "assets/vi-case-courier-after-DY59kVEg.webp",
-      "assets/vi-case-lift-DsdNDImV.webp",
-      "assets/vi-case-carrier-next-step-B7r1eMMc.webp",
-      "assets/vi-case-request-BtiJQL3S.webp",
-      "assets/vi-case-pickup-before-C22RjoPq.webp",
-      "assets/vi-case-courier-before-DsiHIeih.webp",
-      "assets/vi-case-carrier-before-BCZNziyM.webp",
       "assets/portfolio-dns-main-BsJtFvpm.webp",
       "assets/dns-configurator-showreel-vBoi8w4t.mp4",
       "assets/dns-configurator-showreel-CPWzL3kg.webp",
-      "assets/portfolio-dns-selection-DK_kQkjV.webp",
-      "assets/portfolio-dns-comparison-CxH7IHXu.webp",
+      "assets/portfolio-dns-selection-Bm8fuCVL.webp",
+      "assets/portfolio-dns-comparison-9Y_f0hkI.webp",
       "assets/dns-article-return-compact-DuzHmaIk.webp",
       "assets/dns-motherboard-Bnwm7454.webp",
       "assets/vi-heavy-delivery-1dXvnx_D.webp",
-      "assets/vi-checkout-showreel-DT1V3s78.mp4",
-      "assets/vi-checkout-showreel-CTATKF_y.webp",
+      "assets/vi-checkout-showreel-JU15q5CG.mp4",
+      "assets/vi-checkout-showreel-Ub_Etwti.webp",
+      "assets/vi-gallery-pickup-ChFMe-22.webp",
+      "assets/vi-gallery-courier-C7l1ekDf.webp",
+      "assets/vi-gallery-lift-Be316Mp2.webp",
+      "assets/vi-gallery-carrier-DyS0vXWl.webp",
+      "assets/vi-gallery-quote-B28Bi8fN.webp",
       "assets/portfolio-finance-preview-7dhz4f6O.webp",
       "assets/rider-parachute-launch-eDJNil6i.png",
       "assets/rider-parachute-BKQkJFUv.png",
       "assets/flight-CPgym14n.png",
-      "assets/blast-BV942m5W.png"
+      "assets/blast-BV942m5W.png",
+      "assets/vi-audit-carrier-checkout-BM1TiGBa.webp",
+      "assets/vi-case-carrier-before-BCZNziyM.webp",
+      "assets/vi-audit-courier-checkout-DaD6jwS7.webp",
+      "assets/vi-audit-courier-conditions-BagjyIki.webp",
+      "assets/vi-case-pickup-iphone-BxzVijpL.webp"
     ]
   },
   "resume/index.html": {
@@ -127,7 +126,7 @@
     "src": "src/data/screens/dns-build-recommended-articles.webp"
   },
   "src/data/screens/dns-catalog-articles-after.webp": {
-    "file": "assets/dns-catalog-articles-after-DzgkM_Zs.webp",
+    "file": "assets/dns-catalog-articles-after-De2bdDr-.webp",
     "src": "src/data/screens/dns-catalog-articles-after.webp"
   },
   "src/data/screens/dns-catalog-articles-before.webp": {
@@ -143,15 +142,15 @@
     "src": "src/data/screens/dns-compare-before.webp"
   },
   "src/data/screens/dns-compare-select.webp": {
-    "file": "assets/dns-compare-select-DOdWwoVk.webp",
+    "file": "assets/dns-compare-select-D7_6OV1y.webp",
     "src": "src/data/screens/dns-compare-select.webp"
   },
   "src/data/screens/dns-compare-table-expanded.webp": {
-    "file": "assets/dns-compare-table-expanded-DscchlaJ.webp",
+    "file": "assets/dns-compare-table-expanded-CQN2BPKY.webp",
     "src": "src/data/screens/dns-compare-table-expanded.webp"
   },
   "src/data/screens/dns-compare-table.webp": {
-    "file": "assets/dns-compare-table-B0802IVK.webp",
+    "file": "assets/dns-compare-table-Dfhy9Hxq.webp",
     "src": "src/data/screens/dns-compare-table.webp"
   },
   "src/data/screens/dns-competitor-citilink.webp": {
@@ -230,10 +229,6 @@
     "file": "assets/dns-motherboard-Bnwm7454.webp",
     "src": "src/data/screens/dns-motherboard.webp"
   },
-  "src/data/screens/dns-prioritization-evidence-full.webp": {
-    "file": "assets/dns-prioritization-evidence-full-EE3qLeG0.webp",
-    "src": "src/data/screens/dns-prioritization-evidence-full.webp"
-  },
   "src/data/screens/dns-processor-scenario.mp4": {
     "file": "assets/dns-processor-scenario-C0c8op_W.mp4",
     "src": "src/data/screens/dns-processor-scenario.mp4"
@@ -243,7 +238,7 @@
     "src": "src/data/screens/dns-processor-scenario.webp"
   },
   "src/data/screens/dns-product-card-comparison.webp": {
-    "file": "assets/dns-product-card-comparison-C5U4xu-u.webp",
+    "file": "assets/dns-product-card-comparison-DHnBbRoD.webp",
     "src": "src/data/screens/dns-product-card-comparison.webp"
   },
   "src/data/screens/dns-quick-choice.webp": {
@@ -275,7 +270,7 @@
     "src": "src/data/screens/dns-session-save.webp"
   },
   "src/data/screens/portfolio-dns-comparison.webp": {
-    "file": "assets/portfolio-dns-comparison-CxH7IHXu.webp",
+    "file": "assets/portfolio-dns-comparison-9Y_f0hkI.webp",
     "src": "src/data/screens/portfolio-dns-comparison.webp"
   },
   "src/data/screens/portfolio-dns-main.webp": {
@@ -283,60 +278,60 @@
     "src": "src/data/screens/portfolio-dns-main.webp"
   },
   "src/data/screens/portfolio-dns-selection.webp": {
-    "file": "assets/portfolio-dns-selection-DK_kQkjV.webp",
+    "file": "assets/portfolio-dns-selection-Bm8fuCVL.webp",
     "src": "src/data/screens/portfolio-dns-selection.webp"
   },
   "src/data/screens/portfolio-finance-preview.webp": {
     "file": "assets/portfolio-finance-preview-7dhz4f6O.webp",
     "src": "src/data/screens/portfolio-finance-preview.webp"
   },
+  "src/data/screens/vi-audit-carrier-checkout.webp": {
+    "file": "assets/vi-audit-carrier-checkout-BM1TiGBa.webp",
+    "src": "src/data/screens/vi-audit-carrier-checkout.webp"
+  },
+  "src/data/screens/vi-audit-courier-checkout.webp": {
+    "file": "assets/vi-audit-courier-checkout-DaD6jwS7.webp",
+    "src": "src/data/screens/vi-audit-courier-checkout.webp"
+  },
+  "src/data/screens/vi-audit-courier-conditions.webp": {
+    "file": "assets/vi-audit-courier-conditions-BagjyIki.webp",
+    "src": "src/data/screens/vi-audit-courier-conditions.webp"
+  },
   "src/data/screens/vi-case-carrier-before.webp": {
     "file": "assets/vi-case-carrier-before-BCZNziyM.webp",
     "src": "src/data/screens/vi-case-carrier-before.webp"
   },
-  "src/data/screens/vi-case-carrier-next-step.webp": {
-    "file": "assets/vi-case-carrier-next-step-B7r1eMMc.webp",
-    "src": "src/data/screens/vi-case-carrier-next-step.webp"
-  },
-  "src/data/screens/vi-case-carrier.webp": {
-    "file": "assets/vi-case-carrier-DMF_EQZF.webp",
-    "src": "src/data/screens/vi-case-carrier.webp"
-  },
-  "src/data/screens/vi-case-courier-after.webp": {
-    "file": "assets/vi-case-courier-after-DY59kVEg.webp",
-    "src": "src/data/screens/vi-case-courier-after.webp"
-  },
-  "src/data/screens/vi-case-courier-before.webp": {
-    "file": "assets/vi-case-courier-before-DsiHIeih.webp",
-    "src": "src/data/screens/vi-case-courier-before.webp"
-  },
-  "src/data/screens/vi-case-courier-cover.webp": {
-    "file": "assets/vi-case-courier-cover-B-bfMx-o.webp",
-    "src": "src/data/screens/vi-case-courier-cover.webp"
-  },
-  "src/data/screens/vi-case-lift.webp": {
-    "file": "assets/vi-case-lift-DsdNDImV.webp",
-    "src": "src/data/screens/vi-case-lift.webp"
-  },
-  "src/data/screens/vi-case-pickup-after.webp": {
-    "file": "assets/vi-case-pickup-after-DkNNb4q7.webp",
-    "src": "src/data/screens/vi-case-pickup-after.webp"
-  },
-  "src/data/screens/vi-case-pickup-before.webp": {
-    "file": "assets/vi-case-pickup-before-C22RjoPq.webp",
-    "src": "src/data/screens/vi-case-pickup-before.webp"
-  },
-  "src/data/screens/vi-case-request.webp": {
-    "file": "assets/vi-case-request-BtiJQL3S.webp",
-    "src": "src/data/screens/vi-case-request.webp"
+  "src/data/screens/vi-case-pickup-iphone.webp": {
+    "file": "assets/vi-case-pickup-iphone-BxzVijpL.webp",
+    "src": "src/data/screens/vi-case-pickup-iphone.webp"
   },
   "src/data/screens/vi-checkout-showreel.mp4": {
-    "file": "assets/vi-checkout-showreel-DT1V3s78.mp4",
+    "file": "assets/vi-checkout-showreel-JU15q5CG.mp4",
     "src": "src/data/screens/vi-checkout-showreel.mp4"
   },
   "src/data/screens/vi-checkout-showreel.webp": {
-    "file": "assets/vi-checkout-showreel-CTATKF_y.webp",
+    "file": "assets/vi-checkout-showreel-Ub_Etwti.webp",
     "src": "src/data/screens/vi-checkout-showreel.webp"
+  },
+  "src/data/screens/vi-gallery-carrier.webp": {
+    "file": "assets/vi-gallery-carrier-DyS0vXWl.webp",
+    "src": "src/data/screens/vi-gallery-carrier.webp"
+  },
+  "src/data/screens/vi-gallery-courier.webp": {
+    "file": "assets/vi-gallery-courier-C7l1ekDf.webp",
+    "src": "src/data/screens/vi-gallery-courier.webp"
+  },
+  "src/data/screens/vi-gallery-lift.webp": {
+    "file": "assets/vi-gallery-lift-Be316Mp2.webp",
+    "src": "src/data/screens/vi-gallery-lift.webp"
+  },
+  "src/data/screens/vi-gallery-pickup.webp": {
+    "file": "assets/vi-gallery-pickup-ChFMe-22.webp",
+    "src": "src/data/screens/vi-gallery-pickup.webp"
+  },
+  "src/data/screens/vi-gallery-quote.webp": {
+    "file": "assets/vi-gallery-quote-B28Bi8fN.webp",
+    "src": "src/data/screens/vi-gallery-quote.webp"
   },
   "src/data/screens/vi-heavy-delivery.webp": {
     "file": "assets/vi-heavy-delivery-1dXvnx_D.webp",
@@ -363,7 +358,7 @@
     "src": "src/effects/rocket-shot/flight.png"
   },
   "src/effects/rocket-shot/ground-slam.ts": {
-    "file": "assets/ground-slam-B6ec05jJ.js",
+    "file": "assets/ground-slam-BRfH0rAc.js",
     "name": "ground-slam",
     "src": "src/effects/rocket-shot/ground-slam.ts",
     "isDynamicEntry": true,
