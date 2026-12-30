@@ -1,6 +1,10 @@
 {
-  "_CaseTestAccounting-BsYEDBQP.js": {
-    "file": "assets/CaseTestAccounting-BsYEDBQP.js",
+  "_CaseTestAccounting-CrFPcgyf.css": {
+    "file": "assets/CaseTestAccounting-CrFPcgyf.css",
+    "src": "_CaseTestAccounting-CrFPcgyf.css"
+  },
+  "_CaseTestAccounting-D1bazHCh.js": {
+    "file": "assets/CaseTestAccounting-D1bazHCh.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -8,12 +12,8 @@
       "index.html"
     ],
     "css": [
-      "assets/CaseTestAccounting-D6ck5VwA.css"
+      "assets/CaseTestAccounting-CrFPcgyf.css"
     ]
-  },
-  "_CaseTestAccounting-D6ck5VwA.css": {
-    "file": "assets/CaseTestAccounting-D6ck5VwA.css",
-    "src": "_CaseTestAccounting-D6ck5VwA.css"
   },
   "_jsx-runtime-C3cWAN_r.js": {
     "file": "assets/jsx-runtime-C3cWAN_r.js",
@@ -27,7 +27,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-IfgeLCsI.js",
+    "file": "assets/index-64Xoy0Mv.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -41,7 +41,7 @@
       "src/sections/VseinstrumentiCase.tsx"
     ],
     "css": [
-      "assets/index-Bi0HQOYc.css"
+      "assets/index-Br_-g-P5.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -404,7 +404,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-D0b6_vc3.js",
+    "file": "assets/BackgroundControls-ChdCTGHS.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -418,21 +418,21 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-B_GS8Mrn.js",
+    "file": "assets/DnsCase-DeUJSRxK.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "_jsx-runtime-C3cWAN_r.js",
-      "_CaseTestAccounting-BsYEDBQP.js",
-      "index.html"
+      "index.html",
+      "_CaseTestAccounting-D1bazHCh.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
     ],
     "css": [
-      "assets/DnsCase-BU00WxMo.css"
+      "assets/DnsCase-BP26ZH4n.css"
     ],
     "assets": [
       "assets/dns-audit-catalog-2x-BHhQWqXE.webp",
@@ -444,18 +444,18 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-Bjg9bk5a.js",
+    "file": "assets/VseinstrumentiCase-C0FZKWbT.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
-      "_CaseTestAccounting-BsYEDBQP.js",
+      "_CaseTestAccounting-D1bazHCh.js",
       "index.html",
       "_jsx-runtime-C3cWAN_r.js"
     ],
     "css": [
-      "assets/VseinstrumentiCase-BboauvSs.css"
+      "assets/VseinstrumentiCase-Cng4yrxg.css"
     ],
     "assets": [
       "assets/vi-audit-carrier-checkout-BM1TiGBa.webp",
