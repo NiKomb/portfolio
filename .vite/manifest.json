@@ -1,14 +1,22 @@
 {
+  "_rolldown-runtime-XKyaHtl9.js": {
+    "file": "assets/rolldown-runtime-XKyaHtl9.js",
+    "name": "rolldown-runtime"
+  },
   "index.html": {
-    "file": "assets/index-CXm7IUUh.js",
+    "file": "assets/index-BIpBRzsw.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js"
+    ],
     "dynamicImports": [
-      "src/effects/rocket-shot/ground-slam.ts"
+      "src/effects/rocket-shot/ground-slam.ts",
+      "src/sections/BackgroundPreview.tsx"
     ],
     "css": [
-      "assets/index-Cunuhj7i.css"
+      "assets/index-D0KAN0Ck.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -17,6 +25,7 @@
       "assets/pixel-portrait-stardew-nOy2AU_K.webp",
       "assets/pixel-portrait-subnautica-B_CB87yQ.webp",
       "assets/rider-BzxbC2PC.png",
+      "assets/xcore-icon-hCy7caAS.png",
       "assets/dns-session-gpu-DFeJ_iHa.webp",
       "assets/dns-research-catalog-CPRMC-bt.webp",
       "assets/dns-session-motherboard-BR0jbTJK.webp",
@@ -31,35 +40,30 @@
       "assets/dns-interview-memory-Cf7JFlQi.webp",
       "assets/dns-interview-comparison-list-g0I6Ncqn.mp4",
       "assets/dns-interview-comparison-list-Dd40-NIM.webp",
-      "assets/dns-competitor-citilink-gULIEu2v.webp",
-      "assets/dns-competitor-regard-D2jgU783.webp",
-      "assets/dns-competitor-xcore-DPJKEHeC.webp",
       "assets/dns-compare-before-ByLaU45k.webp",
       "assets/dns-compare-select-D7_6OV1y.webp",
-      "assets/dns-compare-table-Dfhy9Hxq.webp",
-      "assets/dns-compare-table-expanded-CQN2BPKY.webp",
+      "assets/dns-comparison-D-aKBZed.mp4",
+      "assets/dns-comparison-BbYDuXaN.webp",
       "assets/dns-product-card-comparison-DHnBbRoD.webp",
       "assets/dns-filter-panel-comparison-D4eCJB-I.png",
       "assets/dns-catalog-articles-before-BP-ggdlu.webp",
       "assets/dns-catalog-articles-after-De2bdDr-.webp",
       "assets/dns-catalog-articles-detail-DhO2YGhr.png",
-      "assets/dns-article-panel-before-Bmh1aUWm.webp",
+      "assets/dns-heat-article-Cdvv0mvu.webp",
       "assets/dns-article-panel-after-D1ZTjZje.webp",
-      "assets/dns-article-panel-states-C93QXMCH.webp",
+      "assets/dns-heat-panel-states-CcJiYnYR.webp",
       "assets/dns-hover-modal-before-BVEYLVqp.webp",
       "assets/dns-hover-modal-after-jBxeNJn3.webp",
       "assets/dns-hover-toggle-states-BSiyfY_o.png",
       "assets/dns-hover-card-differences-CkjDYLWD.png",
-      "assets/dns-processor-scenario-C0c8op_W.mp4",
-      "assets/dns-processor-scenario-BXstw0U1.webp",
-      "assets/dns-quick-choice-BcL8vckZ.webp",
+      "assets/dns-configurator-scenario-CdyVS0Pw.mp4",
+      "assets/dns-configurator-scenario-CyJz31MJ.webp",
       "assets/dns-build-recommended-articles-B8m301l_.webp",
       "assets/portfolio-dns-main-BsJtFvpm.webp",
-      "assets/dns-configurator-showreel-vBoi8w4t.mp4",
-      "assets/dns-configurator-showreel-CPWzL3kg.webp",
+      "assets/dns-configurator-showreel-Bv9LH3BV.mp4",
+      "assets/dns-configurator-showreel-CA3K2BSA.webp",
       "assets/portfolio-dns-selection-Bm8fuCVL.webp",
-      "assets/portfolio-dns-comparison-9Y_f0hkI.webp",
-      "assets/dns-article-return-compact-DuzHmaIk.webp",
+      "assets/dns-compare-table-expanded-CQN2BPKY.webp",
       "assets/dns-motherboard-Bnwm7454.webp",
       "assets/vi-heavy-delivery-1dXvnx_D.webp",
       "assets/vi-checkout-showreel-JU15q5CG.mp4",
@@ -72,6 +76,10 @@
       "assets/portfolio-finance-preview-7dhz4f6O.webp",
       "assets/rider-parachute-launch-eDJNil6i.png",
       "assets/rider-parachute-BKQkJFUv.png",
+      "assets/dns-audit-catalog-2x-BHhQWqXE.webp",
+      "assets/dns-audit-checked-2x-CHpuY1B1.webp",
+      "assets/dns-audit-compare-popup-Bmxzg6z5.png",
+      "assets/dns-audit-table-Dpw8mZk9.jpg",
       "assets/flight-CPgym14n.png",
       "assets/blast-BV942m5W.png",
       "assets/vi-audit-carrier-checkout-BM1TiGBa.webp",
@@ -80,10 +88,6 @@
       "assets/vi-audit-courier-conditions-BagjyIki.webp",
       "assets/vi-case-pickup-iphone-BxzVijpL.webp"
     ]
-  },
-  "resume/index.html": {
-    "file": "assets/index-DoEL4W-Z.css",
-    "src": "resume/index.html"
   },
   "src/data/pixel-portrait-breathedge.webp": {
     "file": "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -109,17 +113,21 @@
     "file": "assets/dns-article-panel-after-D1ZTjZje.webp",
     "src": "src/data/screens/dns-article-panel-after.webp"
   },
-  "src/data/screens/dns-article-panel-before.webp": {
-    "file": "assets/dns-article-panel-before-Bmh1aUWm.webp",
-    "src": "src/data/screens/dns-article-panel-before.webp"
+  "src/data/screens/dns-audit-catalog-2x.webp": {
+    "file": "assets/dns-audit-catalog-2x-BHhQWqXE.webp",
+    "src": "src/data/screens/dns-audit-catalog-2x.webp"
   },
-  "src/data/screens/dns-article-panel-states.webp": {
-    "file": "assets/dns-article-panel-states-C93QXMCH.webp",
-    "src": "src/data/screens/dns-article-panel-states.webp"
+  "src/data/screens/dns-audit-checked-2x.webp": {
+    "file": "assets/dns-audit-checked-2x-CHpuY1B1.webp",
+    "src": "src/data/screens/dns-audit-checked-2x.webp"
   },
-  "src/data/screens/dns-article-return-compact.webp": {
-    "file": "assets/dns-article-return-compact-DuzHmaIk.webp",
-    "src": "src/data/screens/dns-article-return-compact.webp"
+  "src/data/screens/dns-audit-compare-popup.png": {
+    "file": "assets/dns-audit-compare-popup-Bmxzg6z5.png",
+    "src": "src/data/screens/dns-audit-compare-popup.png"
+  },
+  "src/data/screens/dns-audit-table.jpg": {
+    "file": "assets/dns-audit-table-Dpw8mZk9.jpg",
+    "src": "src/data/screens/dns-audit-table.jpg"
   },
   "src/data/screens/dns-build-recommended-articles.webp": {
     "file": "assets/dns-build-recommended-articles-B8m301l_.webp",
@@ -149,33 +157,41 @@
     "file": "assets/dns-compare-table-expanded-CQN2BPKY.webp",
     "src": "src/data/screens/dns-compare-table-expanded.webp"
   },
-  "src/data/screens/dns-compare-table.webp": {
-    "file": "assets/dns-compare-table-Dfhy9Hxq.webp",
-    "src": "src/data/screens/dns-compare-table.webp"
+  "src/data/screens/dns-comparison.mp4": {
+    "file": "assets/dns-comparison-D-aKBZed.mp4",
+    "src": "src/data/screens/dns-comparison.mp4"
   },
-  "src/data/screens/dns-competitor-citilink.webp": {
-    "file": "assets/dns-competitor-citilink-gULIEu2v.webp",
-    "src": "src/data/screens/dns-competitor-citilink.webp"
+  "src/data/screens/dns-comparison.webp": {
+    "file": "assets/dns-comparison-BbYDuXaN.webp",
+    "src": "src/data/screens/dns-comparison.webp"
   },
-  "src/data/screens/dns-competitor-regard.webp": {
-    "file": "assets/dns-competitor-regard-D2jgU783.webp",
-    "src": "src/data/screens/dns-competitor-regard.webp"
+  "src/data/screens/dns-configurator-scenario.mp4": {
+    "file": "assets/dns-configurator-scenario-CdyVS0Pw.mp4",
+    "src": "src/data/screens/dns-configurator-scenario.mp4"
   },
-  "src/data/screens/dns-competitor-xcore.webp": {
-    "file": "assets/dns-competitor-xcore-DPJKEHeC.webp",
-    "src": "src/data/screens/dns-competitor-xcore.webp"
+  "src/data/screens/dns-configurator-scenario.webp": {
+    "file": "assets/dns-configurator-scenario-CyJz31MJ.webp",
+    "src": "src/data/screens/dns-configurator-scenario.webp"
   },
   "src/data/screens/dns-configurator-showreel.mp4": {
-    "file": "assets/dns-configurator-showreel-vBoi8w4t.mp4",
+    "file": "assets/dns-configurator-showreel-Bv9LH3BV.mp4",
     "src": "src/data/screens/dns-configurator-showreel.mp4"
   },
   "src/data/screens/dns-configurator-showreel.webp": {
-    "file": "assets/dns-configurator-showreel-CPWzL3kg.webp",
+    "file": "assets/dns-configurator-showreel-CA3K2BSA.webp",
     "src": "src/data/screens/dns-configurator-showreel.webp"
   },
   "src/data/screens/dns-filter-panel-comparison.png": {
     "file": "assets/dns-filter-panel-comparison-D4eCJB-I.png",
     "src": "src/data/screens/dns-filter-panel-comparison.png"
+  },
+  "src/data/screens/dns-heat-article.webp": {
+    "file": "assets/dns-heat-article-Cdvv0mvu.webp",
+    "src": "src/data/screens/dns-heat-article.webp"
+  },
+  "src/data/screens/dns-heat-panel-states.webp": {
+    "file": "assets/dns-heat-panel-states-CcJiYnYR.webp",
+    "src": "src/data/screens/dns-heat-panel-states.webp"
   },
   "src/data/screens/dns-hover-card-differences.png": {
     "file": "assets/dns-hover-card-differences-CkjDYLWD.png",
@@ -229,21 +245,9 @@
     "file": "assets/dns-motherboard-Bnwm7454.webp",
     "src": "src/data/screens/dns-motherboard.webp"
   },
-  "src/data/screens/dns-processor-scenario.mp4": {
-    "file": "assets/dns-processor-scenario-C0c8op_W.mp4",
-    "src": "src/data/screens/dns-processor-scenario.mp4"
-  },
-  "src/data/screens/dns-processor-scenario.webp": {
-    "file": "assets/dns-processor-scenario-BXstw0U1.webp",
-    "src": "src/data/screens/dns-processor-scenario.webp"
-  },
   "src/data/screens/dns-product-card-comparison.webp": {
     "file": "assets/dns-product-card-comparison-DHnBbRoD.webp",
     "src": "src/data/screens/dns-product-card-comparison.webp"
-  },
-  "src/data/screens/dns-quick-choice.webp": {
-    "file": "assets/dns-quick-choice-BcL8vckZ.webp",
-    "src": "src/data/screens/dns-quick-choice.webp"
   },
   "src/data/screens/dns-research-catalog.webp": {
     "file": "assets/dns-research-catalog-CPRMC-bt.webp",
@@ -268,10 +272,6 @@
   "src/data/screens/dns-session-save.webp": {
     "file": "assets/dns-session-save-C7U0gpvB.webp",
     "src": "src/data/screens/dns-session-save.webp"
-  },
-  "src/data/screens/portfolio-dns-comparison.webp": {
-    "file": "assets/portfolio-dns-comparison-9Y_f0hkI.webp",
-    "src": "src/data/screens/portfolio-dns-comparison.webp"
   },
   "src/data/screens/portfolio-dns-main.webp": {
     "file": "assets/portfolio-dns-main-BsJtFvpm.webp",
@@ -337,6 +337,10 @@
     "file": "assets/vi-heavy-delivery-1dXvnx_D.webp",
     "src": "src/data/screens/vi-heavy-delivery.webp"
   },
+  "src/data/screens/xcore-icon.png": {
+    "file": "assets/xcore-icon-hCy7caAS.png",
+    "src": "src/data/screens/xcore-icon.png"
+  },
   "src/effects/mascot/rider-parachute-launch.png": {
     "file": "assets/rider-parachute-launch-eDJNil6i.png",
     "src": "src/effects/mascot/rider-parachute-launch.png"
@@ -358,12 +362,45 @@
     "src": "src/effects/rocket-shot/flight.png"
   },
   "src/effects/rocket-shot/ground-slam.ts": {
-    "file": "assets/ground-slam-BRfH0rAc.js",
+    "file": "assets/ground-slam-BsRQcXdb.js",
     "name": "ground-slam",
     "src": "src/effects/rocket-shot/ground-slam.ts",
     "isDynamicEntry": true,
     "imports": [
+      "_rolldown-runtime-XKyaHtl9.js"
+    ]
+  },
+  "src/sections/BackgroundControls.tsx": {
+    "file": "assets/BackgroundControls-VrT-4exX.js",
+    "name": "BackgroundControls",
+    "src": "src/sections/BackgroundControls.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
+      "index.html",
+      "src/sections/BackgroundPreview.tsx"
+    ],
+    "css": [
+      "assets/BackgroundControls-WMUFhKZA.css"
+    ]
+  },
+  "src/sections/BackgroundPreview.tsx": {
+    "file": "assets/BackgroundPreview-DC2qEaWn.js",
+    "name": "BackgroundPreview",
+    "src": "src/sections/BackgroundPreview.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-XKyaHtl9.js",
       "index.html"
+    ],
+    "dynamicImports": [
+      "src/sections/BackgroundControls.tsx"
+    ],
+    "css": [
+      "assets/BackgroundPreview--r0DMMt8.css"
+    ],
+    "assets": [
+      "assets/field.worker-CTJ10H5c.js"
     ]
   }
 }
