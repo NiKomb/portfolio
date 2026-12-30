@@ -1,10 +1,6 @@
 {
-  "_CaseTestAccounting-D6ck5VwA.css": {
-    "file": "assets/CaseTestAccounting-D6ck5VwA.css",
-    "src": "_CaseTestAccounting-D6ck5VwA.css"
-  },
-  "_CaseTestAccounting-WQl0Wz46.js": {
-    "file": "assets/CaseTestAccounting-WQl0Wz46.js",
+  "_CaseTestAccounting-BsYEDBQP.js": {
+    "file": "assets/CaseTestAccounting-BsYEDBQP.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -14,6 +10,10 @@
     "css": [
       "assets/CaseTestAccounting-D6ck5VwA.css"
     ]
+  },
+  "_CaseTestAccounting-D6ck5VwA.css": {
+    "file": "assets/CaseTestAccounting-D6ck5VwA.css",
+    "src": "_CaseTestAccounting-D6ck5VwA.css"
   },
   "_jsx-runtime-C3cWAN_r.js": {
     "file": "assets/jsx-runtime-C3cWAN_r.js",
@@ -27,7 +27,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-COosya8T.js",
+    "file": "assets/index-IfgeLCsI.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -366,34 +366,6 @@
     "file": "assets/vi-preview-courier-comparison-BPnFqFhu.webp",
     "src": "src/data/screens/vi-preview-courier-comparison.webp"
   },
-  "src/data/screens/vi-preview-heavy-carrier.webp": {
-    "file": "assets/vi-preview-heavy-carrier-CIWEk6al.webp",
-    "src": "src/data/screens/vi-preview-heavy-carrier.webp"
-  },
-  "src/data/screens/vi-preview-heavy-courier.webp": {
-    "file": "assets/vi-preview-heavy-courier-BBEWTd77.webp",
-    "src": "src/data/screens/vi-preview-heavy-courier.webp"
-  },
-  "src/data/screens/vi-preview-heavy-pickup.webp": {
-    "file": "assets/vi-preview-heavy-pickup-o-DubwY1.webp",
-    "src": "src/data/screens/vi-preview-heavy-pickup.webp"
-  },
-  "src/data/screens/vi-preview-light-courier.webp": {
-    "file": "assets/vi-preview-light-courier-1zACIEQQ.webp",
-    "src": "src/data/screens/vi-preview-light-courier.webp"
-  },
-  "src/data/screens/vi-preview-light-date.webp": {
-    "file": "assets/vi-preview-light-date-CNWfP8eB.webp",
-    "src": "src/data/screens/vi-preview-light-date.webp"
-  },
-  "src/data/screens/vi-preview-light-floor.webp": {
-    "file": "assets/vi-preview-light-floor-B1v73twO.webp",
-    "src": "src/data/screens/vi-preview-light-floor.webp"
-  },
-  "src/data/screens/vi-preview-light-pickup.webp": {
-    "file": "assets/vi-preview-light-pickup-DVEx8bpE.webp",
-    "src": "src/data/screens/vi-preview-light-pickup.webp"
-  },
   "src/data/screens/vi-preview-pickup-comparison.webp": {
     "file": "assets/vi-preview-pickup-comparison-DJ3WiUXK.webp",
     "src": "src/data/screens/vi-preview-pickup-comparison.webp"
@@ -432,7 +404,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-BJR3MwDM.js",
+    "file": "assets/BackgroundControls-D0b6_vc3.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -446,14 +418,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-PN2my4op.js",
+    "file": "assets/DnsCase-B_GS8Mrn.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "_jsx-runtime-C3cWAN_r.js",
-      "_CaseTestAccounting-WQl0Wz46.js",
+      "_CaseTestAccounting-BsYEDBQP.js",
       "index.html"
     ],
     "dynamicImports": [
@@ -472,18 +444,18 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-CZoZQMi8.js",
+    "file": "assets/VseinstrumentiCase-Bjg9bk5a.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
-      "_CaseTestAccounting-WQl0Wz46.js",
+      "_CaseTestAccounting-BsYEDBQP.js",
       "index.html",
       "_jsx-runtime-C3cWAN_r.js"
     ],
     "css": [
-      "assets/VseinstrumentiCase-BkttiSnl.css"
+      "assets/VseinstrumentiCase-BboauvSs.css"
     ],
     "assets": [
       "assets/vi-audit-carrier-checkout-BM1TiGBa.webp",
@@ -492,14 +464,7 @@
       "assets/vi-preview-pickup-comparison-DJ3WiUXK.webp",
       "assets/vi-audit-courier-checkout-DaD6jwS7.webp",
       "assets/vi-audit-courier-conditions-BagjyIki.webp",
-      "assets/vi-case-pickup-iphone-BxzVijpL.webp",
-      "assets/vi-preview-light-pickup-DVEx8bpE.webp",
-      "assets/vi-preview-light-courier-1zACIEQQ.webp",
-      "assets/vi-preview-light-floor-B1v73twO.webp",
-      "assets/vi-preview-light-date-CNWfP8eB.webp",
-      "assets/vi-preview-heavy-pickup-o-DubwY1.webp",
-      "assets/vi-preview-heavy-courier-BBEWTd77.webp",
-      "assets/vi-preview-heavy-carrier-CIWEk6al.webp"
+      "assets/vi-case-pickup-iphone-BxzVijpL.webp"
     ]
   }
 }
