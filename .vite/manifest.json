@@ -3,8 +3,8 @@
     "file": "assets/CaseTestAccounting-D6ck5VwA.css",
     "src": "_CaseTestAccounting-D6ck5VwA.css"
   },
-  "_CaseTestAccounting-D9CPPWC8.js": {
-    "file": "assets/CaseTestAccounting-D9CPPWC8.js",
+  "_CaseTestAccounting-WQl0Wz46.js": {
+    "file": "assets/CaseTestAccounting-WQl0Wz46.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -27,7 +27,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-Com-7wQj.js",
+    "file": "assets/index-COosya8T.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -432,7 +432,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-CHNfW4py.js",
+    "file": "assets/BackgroundControls-BJR3MwDM.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -446,14 +446,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-CYAXnj6R.js",
+    "file": "assets/DnsCase-PN2my4op.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "_jsx-runtime-C3cWAN_r.js",
-      "_CaseTestAccounting-D9CPPWC8.js",
+      "_CaseTestAccounting-WQl0Wz46.js",
       "index.html"
     ],
     "dynamicImports": [
@@ -472,13 +472,13 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-CpmzdYep.js",
+    "file": "assets/VseinstrumentiCase-CZoZQMi8.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
-      "_CaseTestAccounting-D9CPPWC8.js",
+      "_CaseTestAccounting-WQl0Wz46.js",
       "index.html",
       "_jsx-runtime-C3cWAN_r.js"
     ],
