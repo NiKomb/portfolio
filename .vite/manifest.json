@@ -3,8 +3,8 @@
     "file": "assets/CaseTestAccounting-D6ck5VwA.css",
     "src": "_CaseTestAccounting-D6ck5VwA.css"
   },
-  "_CaseTestAccounting-u3iDTyTI.js": {
-    "file": "assets/CaseTestAccounting-u3iDTyTI.js",
+  "_CaseTestAccounting-Dl7CsEAM.js": {
+    "file": "assets/CaseTestAccounting-Dl7CsEAM.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -27,7 +27,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-BkZmsBlt.js",
+    "file": "assets/index-DmGlhmhs.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -432,7 +432,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-DzS6IHLQ.js",
+    "file": "assets/BackgroundControls-CyGRlD7W.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -446,14 +446,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-Bpj_Tf_9.js",
+    "file": "assets/DnsCase-DwfR88MS.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "_jsx-runtime-C3cWAN_r.js",
-      "_CaseTestAccounting-u3iDTyTI.js",
+      "_CaseTestAccounting-Dl7CsEAM.js",
       "index.html"
     ],
     "dynamicImports": [
@@ -472,18 +472,18 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-Bb12zrTF.js",
+    "file": "assets/VseinstrumentiCase-C1qiIu_U.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
-      "_CaseTestAccounting-u3iDTyTI.js",
+      "_CaseTestAccounting-Dl7CsEAM.js",
       "index.html",
       "_jsx-runtime-C3cWAN_r.js"
     ],
     "css": [
-      "assets/VseinstrumentiCase-D0PdwXa7.css"
+      "assets/VseinstrumentiCase-BkttiSnl.css"
     ],
     "assets": [
       "assets/vi-audit-carrier-checkout-BM1TiGBa.webp",
