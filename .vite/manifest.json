@@ -1,6 +1,6 @@
 {
-  "_CaseTestAccounting-BlO2xJwl.js": {
-    "file": "assets/CaseTestAccounting-BlO2xJwl.js",
+  "_CaseTestAccounting-B4u65ApS.js": {
+    "file": "assets/CaseTestAccounting-B4u65ApS.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -27,7 +27,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-C_d93m1d.js",
+    "file": "assets/index-Di4ehyig.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -41,7 +41,7 @@
       "src/sections/VseinstrumentiCase.tsx"
     ],
     "css": [
-      "assets/index-BjJhDNaL.css"
+      "assets/index-XWirwi4Z.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -404,7 +404,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-BLsZ65U9.js",
+    "file": "assets/BackgroundControls-BJkpFenI.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -418,7 +418,7 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-DR8Ykiru.js",
+    "file": "assets/DnsCase-DrDpju6F.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
@@ -426,7 +426,7 @@
       "_rolldown-runtime-XKyaHtl9.js",
       "_jsx-runtime-C3cWAN_r.js",
       "index.html",
-      "_CaseTestAccounting-BlO2xJwl.js"
+      "_CaseTestAccounting-B4u65ApS.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -444,14 +444,14 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-DlHYX6V9.js",
+    "file": "assets/VseinstrumentiCase-8P9oltd7.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
-      "_CaseTestAccounting-BlO2xJwl.js",
       "index.html",
+      "_CaseTestAccounting-B4u65ApS.js",
       "_jsx-runtime-C3cWAN_r.js"
     ],
     "css": [
