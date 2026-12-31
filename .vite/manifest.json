@@ -3,8 +3,8 @@
     "file": "assets/CaseTestAccounting-CrFPcgyf.css",
     "src": "_CaseTestAccounting-CrFPcgyf.css"
   },
-  "_CaseTestAccounting-D1bazHCh.js": {
-    "file": "assets/CaseTestAccounting-D1bazHCh.js",
+  "_CaseTestAccounting-_LLLMKtn.js": {
+    "file": "assets/CaseTestAccounting-_LLLMKtn.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -27,7 +27,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-64Xoy0Mv.js",
+    "file": "assets/index-Cyfl76op.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -41,7 +41,7 @@
       "src/sections/VseinstrumentiCase.tsx"
     ],
     "css": [
-      "assets/index-Br_-g-P5.css"
+      "assets/index-BjJhDNaL.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -86,14 +86,14 @@
       "assets/dns-build-recommended-articles-B8m301l_.webp",
       "assets/portfolio-dns-main-BsJtFvpm.webp",
       "assets/dns-configurator-showreel-Bv9LH3BV.mp4",
-      "assets/dns-configurator-showreel-preview-CE_ncRKR.mp4",
+      "assets/dns-configurator-showreel-preview-MY-RUP9m.mp4",
       "assets/dns-configurator-showreel-CA3K2BSA.webp",
       "assets/portfolio-dns-selection-Bm8fuCVL.webp",
       "assets/dns-compare-table-expanded-CQN2BPKY.webp",
       "assets/dns-motherboard-Bnwm7454.webp",
       "assets/vi-heavy-delivery-1dXvnx_D.webp",
       "assets/vi-checkout-showreel-JU15q5CG.mp4",
-      "assets/vi-checkout-showreel-preview-DNgD6hey.mp4",
+      "assets/vi-checkout-showreel-preview-B64NUIVv.mp4",
       "assets/vi-checkout-showreel-Ub_Etwti.webp",
       "assets/vi-gallery-pickup-ChFMe-22.webp",
       "assets/vi-gallery-courier-C7l1ekDf.webp",
@@ -191,7 +191,7 @@
     "src": "src/data/screens/dns-configurator-scenario.webp"
   },
   "src/data/screens/dns-configurator-showreel-preview.mp4": {
-    "file": "assets/dns-configurator-showreel-preview-CE_ncRKR.mp4",
+    "file": "assets/dns-configurator-showreel-preview-MY-RUP9m.mp4",
     "src": "src/data/screens/dns-configurator-showreel-preview.mp4"
   },
   "src/data/screens/dns-configurator-showreel.mp4": {
@@ -323,7 +323,7 @@
     "src": "src/data/screens/vi-case-pickup-iphone.webp"
   },
   "src/data/screens/vi-checkout-showreel-preview.mp4": {
-    "file": "assets/vi-checkout-showreel-preview-DNgD6hey.mp4",
+    "file": "assets/vi-checkout-showreel-preview-B64NUIVv.mp4",
     "src": "src/data/screens/vi-checkout-showreel-preview.mp4"
   },
   "src/data/screens/vi-checkout-showreel.mp4": {
@@ -404,7 +404,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-ChdCTGHS.js",
+    "file": "assets/BackgroundControls-DJaolWmq.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -418,7 +418,7 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-DeUJSRxK.js",
+    "file": "assets/DnsCase-DmxydqW2.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
@@ -426,7 +426,7 @@
       "_rolldown-runtime-XKyaHtl9.js",
       "_jsx-runtime-C3cWAN_r.js",
       "index.html",
-      "_CaseTestAccounting-D1bazHCh.js"
+      "_CaseTestAccounting-_LLLMKtn.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -444,13 +444,13 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-C0FZKWbT.js",
+    "file": "assets/VseinstrumentiCase-G1b798UE.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
-      "_CaseTestAccounting-D1bazHCh.js",
+      "_CaseTestAccounting-_LLLMKtn.js",
       "index.html",
       "_jsx-runtime-C3cWAN_r.js"
     ],
