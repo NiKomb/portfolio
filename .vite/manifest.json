@@ -1,10 +1,6 @@
 {
-  "_CaseTestAccounting-CrFPcgyf.css": {
-    "file": "assets/CaseTestAccounting-CrFPcgyf.css",
-    "src": "_CaseTestAccounting-CrFPcgyf.css"
-  },
-  "_CaseTestAccounting-DqdZ-1Ta.js": {
-    "file": "assets/CaseTestAccounting-DqdZ-1Ta.js",
+  "_CaseTestAccounting-8ZfY8P8_.js": {
+    "file": "assets/CaseTestAccounting-8ZfY8P8_.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -14,12 +10,16 @@
       "assets/CaseTestAccounting-CrFPcgyf.css"
     ]
   },
+  "_CaseTestAccounting-CrFPcgyf.css": {
+    "file": "assets/CaseTestAccounting-CrFPcgyf.css",
+    "src": "_CaseTestAccounting-CrFPcgyf.css"
+  },
   "_rolldown-runtime-XKyaHtl9.js": {
     "file": "assets/rolldown-runtime-XKyaHtl9.js",
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-DGX8xYem.js",
+    "file": "assets/index-CQKchqf5.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -41,6 +41,9 @@
       "assets/pixel-portrait-stardew-nOy2AU_K.webp",
       "assets/pixel-portrait-subnautica-B_CB87yQ.webp",
       "assets/rider-BzxbC2PC.png",
+      "assets/concept-klubok-U1NqAcvg.mp4",
+      "assets/concept-klubok-preview-BE89PMeB.mp4",
+      "assets/concept-klubok-poster-Dl2ccwXC.webp",
       "assets/concept-lovi-B066XtDp.mp4",
       "assets/concept-lovi-preview-DZHZlyxM.mp4",
       "assets/concept-lovi-poster-DwtBsw3e.webp",
@@ -166,6 +169,18 @@
   "src/data/screens/concept-filter.png": {
     "file": "assets/concept-filter-D1dt2tZn.png",
     "src": "src/data/screens/concept-filter.png"
+  },
+  "src/data/screens/concept-klubok-poster.webp": {
+    "file": "assets/concept-klubok-poster-Dl2ccwXC.webp",
+    "src": "src/data/screens/concept-klubok-poster.webp"
+  },
+  "src/data/screens/concept-klubok-preview.mp4": {
+    "file": "assets/concept-klubok-preview-BE89PMeB.mp4",
+    "src": "src/data/screens/concept-klubok-preview.mp4"
+  },
+  "src/data/screens/concept-klubok.mp4": {
+    "file": "assets/concept-klubok-U1NqAcvg.mp4",
+    "src": "src/data/screens/concept-klubok.mp4"
   },
   "src/data/screens/concept-lovi-poster.webp": {
     "file": "assets/concept-lovi-poster-DwtBsw3e.webp",
@@ -545,7 +560,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-DQ6hGab3.js",
+    "file": "assets/BackgroundControls-P-qFNF5v.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -558,14 +573,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-DAvFjKaO.js",
+    "file": "assets/DnsCase-DZFjEMSf.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-DqdZ-1Ta.js"
+      "_CaseTestAccounting-8ZfY8P8_.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -583,14 +598,14 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-Dq2cFnL7.js",
+    "file": "assets/VseinstrumentiCase-DHDYDXYD.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-DqdZ-1Ta.js"
+      "_CaseTestAccounting-8ZfY8P8_.js"
     ],
     "css": [
       "assets/VseinstrumentiCase-Cng4yrxg.css"
