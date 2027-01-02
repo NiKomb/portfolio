@@ -1,6 +1,10 @@
 {
-  "_CaseTestAccounting-8kZnxbsj.js": {
-    "file": "assets/CaseTestAccounting-8kZnxbsj.js",
+  "_CaseTestAccounting-CrFPcgyf.css": {
+    "file": "assets/CaseTestAccounting-CrFPcgyf.css",
+    "src": "_CaseTestAccounting-CrFPcgyf.css"
+  },
+  "_CaseTestAccounting-D18PL9Vt.js": {
+    "file": "assets/CaseTestAccounting-D18PL9Vt.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -10,16 +14,12 @@
       "assets/CaseTestAccounting-CrFPcgyf.css"
     ]
   },
-  "_CaseTestAccounting-CrFPcgyf.css": {
-    "file": "assets/CaseTestAccounting-CrFPcgyf.css",
-    "src": "_CaseTestAccounting-CrFPcgyf.css"
-  },
   "_rolldown-runtime-XKyaHtl9.js": {
     "file": "assets/rolldown-runtime-XKyaHtl9.js",
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-CMWoXB_G.js",
+    "file": "assets/index-CcvDZuCu.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -32,7 +32,7 @@
       "src/sections/VseinstrumentiCase.tsx"
     ],
     "css": [
-      "assets/index-jdR7Thjr.css"
+      "assets/index-Je_0uR_N.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -41,6 +41,14 @@
       "assets/pixel-portrait-stardew-nOy2AU_K.webp",
       "assets/pixel-portrait-subnautica-B_CB87yQ.webp",
       "assets/rider-BzxbC2PC.png",
+      "assets/concept-myshares-gallery-D9Zsqzug.mp4",
+      "assets/concept-myshares-mobile-B9U3csJW.mp4",
+      "assets/concept-myshares-preview-DxDzxNzp.mp4",
+      "assets/concept-myshares-poster-BAZVqawU.webp",
+      "assets/concept-ferro-gallery-B_YSRN_4.mp4",
+      "assets/concept-ferro-mobile-D5eaWWYC.mp4",
+      "assets/concept-ferro-preview-CdWlYRqN.mp4",
+      "assets/concept-ferro-poster-DsmvHNkb.webp",
       "assets/concept-xray-gallery-Q83ZdkNM.mp4",
       "assets/concept-xray-mobile-BJ6aTBpj.mp4",
       "assets/concept-xray-preview-Cg3kTXHy.mp4",
@@ -53,16 +61,6 @@
       "assets/concept-lovi-mobile-B-TBPZEW.mp4",
       "assets/concept-lovi-preview-DZHZlyxM.mp4",
       "assets/concept-lovi-poster-DwtBsw3e.webp",
-      "assets/concept-myshares-gallery-D9Zsqzug.mp4",
-      "assets/concept-myshares-mobile-B9U3csJW.mp4",
-      "assets/concept-myshares-preview-DxDzxNzp.mp4",
-      "assets/concept-myshares-poster-BAZVqawU.webp",
-      "assets/design30-shares-list-Bbpb6ZG3.png",
-      "assets/design30-shares-list-preview-B3PPbZAU.webp",
-      "assets/design30-shares-objects-Bvrmqd-c.png",
-      "assets/design30-shares-objects-preview-CG6qkVps.webp",
-      "assets/design30-shares-story-lxkny0qf.png",
-      "assets/design30-shares-story-preview-DsOTUv8N.webp",
       "assets/concept-riso-xhZI8nth.png",
       "assets/concept-riso-preview-CpgdCs6l.webp",
       "assets/concept-sequence-h6eK4H49.png",
@@ -152,6 +150,22 @@
   "src/data/screens/alfa-air.png": {
     "file": "assets/alfa-air-ClkuUfNK.png",
     "src": "src/data/screens/alfa-air.png"
+  },
+  "src/data/screens/concept-ferro-gallery.mp4": {
+    "file": "assets/concept-ferro-gallery-B_YSRN_4.mp4",
+    "src": "src/data/screens/concept-ferro-gallery.mp4"
+  },
+  "src/data/screens/concept-ferro-mobile.mp4": {
+    "file": "assets/concept-ferro-mobile-D5eaWWYC.mp4",
+    "src": "src/data/screens/concept-ferro-mobile.mp4"
+  },
+  "src/data/screens/concept-ferro-poster.webp": {
+    "file": "assets/concept-ferro-poster-DsmvHNkb.webp",
+    "src": "src/data/screens/concept-ferro-poster.webp"
+  },
+  "src/data/screens/concept-ferro-preview.mp4": {
+    "file": "assets/concept-ferro-preview-CdWlYRqN.mp4",
+    "src": "src/data/screens/concept-ferro-preview.mp4"
   },
   "src/data/screens/concept-film-preview.webp": {
     "file": "assets/concept-film-preview-Cn2FYGa1.webp",
@@ -256,30 +270,6 @@
   "src/data/screens/concept-xray-preview.mp4": {
     "file": "assets/concept-xray-preview-Cg3kTXHy.mp4",
     "src": "src/data/screens/concept-xray-preview.mp4"
-  },
-  "src/data/screens/design30-shares-list-preview.webp": {
-    "file": "assets/design30-shares-list-preview-B3PPbZAU.webp",
-    "src": "src/data/screens/design30-shares-list-preview.webp"
-  },
-  "src/data/screens/design30-shares-list.png": {
-    "file": "assets/design30-shares-list-Bbpb6ZG3.png",
-    "src": "src/data/screens/design30-shares-list.png"
-  },
-  "src/data/screens/design30-shares-objects-preview.webp": {
-    "file": "assets/design30-shares-objects-preview-CG6qkVps.webp",
-    "src": "src/data/screens/design30-shares-objects-preview.webp"
-  },
-  "src/data/screens/design30-shares-objects.png": {
-    "file": "assets/design30-shares-objects-Bvrmqd-c.png",
-    "src": "src/data/screens/design30-shares-objects.png"
-  },
-  "src/data/screens/design30-shares-story-preview.webp": {
-    "file": "assets/design30-shares-story-preview-DsOTUv8N.webp",
-    "src": "src/data/screens/design30-shares-story-preview.webp"
-  },
-  "src/data/screens/design30-shares-story.png": {
-    "file": "assets/design30-shares-story-lxkny0qf.png",
-    "src": "src/data/screens/design30-shares-story.png"
   },
   "src/data/screens/dns-article-panel-after.webp": {
     "file": "assets/dns-article-panel-after-D1ZTjZje.webp",
@@ -555,7 +545,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-SvJjB7ZQ.js",
+    "file": "assets/BackgroundControls-NyDmIrcM.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -568,14 +558,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-wmHpRlrg.js",
+    "file": "assets/DnsCase-Dee5UE64.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-8kZnxbsj.js"
+      "_CaseTestAccounting-D18PL9Vt.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -593,14 +583,14 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-CgzzouzJ.js",
+    "file": "assets/VseinstrumentiCase-DT0gbn1R.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-8kZnxbsj.js"
+      "_CaseTestAccounting-D18PL9Vt.js"
     ],
     "css": [
       "assets/VseinstrumentiCase-Cng4yrxg.css"
