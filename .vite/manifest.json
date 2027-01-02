@@ -1,6 +1,6 @@
 {
-  "_CaseTestAccounting-BShim6rl.js": {
-    "file": "assets/CaseTestAccounting-BShim6rl.js",
+  "_CaseTestAccounting-BX5fOlhQ.js": {
+    "file": "assets/CaseTestAccounting-BX5fOlhQ.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -19,7 +19,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-mqjUiMAX.js",
+    "file": "assets/index-CddUt2--.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -41,7 +41,8 @@
       "assets/pixel-portrait-stardew-nOy2AU_K.webp",
       "assets/pixel-portrait-subnautica-B_CB87yQ.webp",
       "assets/rider-BzxbC2PC.png",
-      "assets/concept-xray--SFij39u.mp4",
+      "assets/concept-xray-gallery-Q83ZdkNM.mp4",
+      "assets/concept-xray-mobile-BJ6aTBpj.mp4",
       "assets/concept-xray-preview-Cg3kTXHy.mp4",
       "assets/concept-xray-poster-Do7teoGJ.webp",
       "assets/concept-klubok-U1NqAcvg.mp4",
@@ -225,6 +226,14 @@
     "file": "assets/concept-sequence-h6eK4H49.png",
     "src": "src/data/screens/concept-sequence.png"
   },
+  "src/data/screens/concept-xray-gallery.mp4": {
+    "file": "assets/concept-xray-gallery-Q83ZdkNM.mp4",
+    "src": "src/data/screens/concept-xray-gallery.mp4"
+  },
+  "src/data/screens/concept-xray-mobile.mp4": {
+    "file": "assets/concept-xray-mobile-BJ6aTBpj.mp4",
+    "src": "src/data/screens/concept-xray-mobile.mp4"
+  },
   "src/data/screens/concept-xray-poster.webp": {
     "file": "assets/concept-xray-poster-Do7teoGJ.webp",
     "src": "src/data/screens/concept-xray-poster.webp"
@@ -232,10 +241,6 @@
   "src/data/screens/concept-xray-preview.mp4": {
     "file": "assets/concept-xray-preview-Cg3kTXHy.mp4",
     "src": "src/data/screens/concept-xray-preview.mp4"
-  },
-  "src/data/screens/concept-xray.mp4": {
-    "file": "assets/concept-xray--SFij39u.mp4",
-    "src": "src/data/screens/concept-xray.mp4"
   },
   "src/data/screens/design30-shares-list-preview.webp": {
     "file": "assets/design30-shares-list-preview-B3PPbZAU.webp",
@@ -535,7 +540,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-CIz2Qbmn.js",
+    "file": "assets/BackgroundControls-BA0k4poq.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -548,14 +553,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase--k2qW8th.js",
+    "file": "assets/DnsCase-CWRg8_hf.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-BShim6rl.js"
+      "_CaseTestAccounting-BX5fOlhQ.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -573,14 +578,14 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-COvOlXVV.js",
+    "file": "assets/VseinstrumentiCase-DS7tjP0N.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-BShim6rl.js"
+      "_CaseTestAccounting-BX5fOlhQ.js"
     ],
     "css": [
       "assets/VseinstrumentiCase-Cng4yrxg.css"
