@@ -1,6 +1,6 @@
 {
-  "_CaseTestAccounting-C-QDekqW.js": {
-    "file": "assets/CaseTestAccounting-C-QDekqW.js",
+  "_CaseTestAccounting-8kZnxbsj.js": {
+    "file": "assets/CaseTestAccounting-8kZnxbsj.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -19,7 +19,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-4wk5fGmE.js",
+    "file": "assets/index-CMWoXB_G.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -32,7 +32,7 @@
       "src/sections/VseinstrumentiCase.tsx"
     ],
     "css": [
-      "assets/index-Bp6LPvhC.css"
+      "assets/index-jdR7Thjr.css"
     ],
     "assets": [
       "assets/pixel-portrait-breathedge-R1_0uMJy.webp",
@@ -45,7 +45,7 @@
       "assets/concept-xray-mobile-BJ6aTBpj.mp4",
       "assets/concept-xray-preview-Cg3kTXHy.mp4",
       "assets/concept-xray-poster-Do7teoGJ.webp",
-      "assets/concept-klubok-gallery-D27uaT9y.mp4",
+      "assets/concept-klubok-gallery-DL9UtmzJ.mp4",
       "assets/concept-klubok-mobile-9JD4xgVK.mp4",
       "assets/concept-klubok-preview-BE89PMeB.mp4",
       "assets/concept-klubok-poster-Dl2ccwXC.webp",
@@ -109,14 +109,14 @@
       "assets/dns-build-recommended-articles-B8m301l_.webp",
       "assets/portfolio-dns-main-BsJtFvpm.webp",
       "assets/dns-configurator-showreel-Bv9LH3BV.mp4",
-      "assets/dns-configurator-showreel-preview-MY-RUP9m.mp4",
+      "assets/dns-configurator-showreel-preview-CiJD3JAQ.mp4",
       "assets/dns-configurator-showreel-CA3K2BSA.webp",
       "assets/portfolio-dns-selection-Bm8fuCVL.webp",
       "assets/dns-compare-table-expanded-CQN2BPKY.webp",
       "assets/dns-motherboard-Bnwm7454.webp",
       "assets/vi-heavy-delivery-1dXvnx_D.webp",
       "assets/vi-checkout-showreel-JU15q5CG.mp4",
-      "assets/vi-checkout-showreel-preview-B64NUIVv.mp4",
+      "assets/vi-checkout-showreel-preview-tzoFK7KT.mp4",
       "assets/vi-checkout-showreel-Ub_Etwti.webp",
       "assets/vi-gallery-pickup-ChFMe-22.webp",
       "assets/vi-gallery-courier-C7l1ekDf.webp",
@@ -170,7 +170,7 @@
     "src": "src/data/screens/concept-filter.png"
   },
   "src/data/screens/concept-klubok-gallery.mp4": {
-    "file": "assets/concept-klubok-gallery-D27uaT9y.mp4",
+    "file": "assets/concept-klubok-gallery-DL9UtmzJ.mp4",
     "src": "src/data/screens/concept-klubok-gallery.mp4"
   },
   "src/data/screens/concept-klubok-mobile.mp4": {
@@ -346,7 +346,7 @@
     "src": "src/data/screens/dns-configurator-scenario.webp"
   },
   "src/data/screens/dns-configurator-showreel-preview.mp4": {
-    "file": "assets/dns-configurator-showreel-preview-MY-RUP9m.mp4",
+    "file": "assets/dns-configurator-showreel-preview-CiJD3JAQ.mp4",
     "src": "src/data/screens/dns-configurator-showreel-preview.mp4"
   },
   "src/data/screens/dns-configurator-showreel.mp4": {
@@ -474,7 +474,7 @@
     "src": "src/data/screens/vi-case-pickup-iphone.webp"
   },
   "src/data/screens/vi-checkout-showreel-preview.mp4": {
-    "file": "assets/vi-checkout-showreel-preview-B64NUIVv.mp4",
+    "file": "assets/vi-checkout-showreel-preview-tzoFK7KT.mp4",
     "src": "src/data/screens/vi-checkout-showreel-preview.mp4"
   },
   "src/data/screens/vi-checkout-showreel.mp4": {
@@ -555,7 +555,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-jSUeWXho.js",
+    "file": "assets/BackgroundControls-SvJjB7ZQ.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -568,14 +568,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-DRMpUUkF.js",
+    "file": "assets/DnsCase-wmHpRlrg.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-C-QDekqW.js"
+      "_CaseTestAccounting-8kZnxbsj.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -593,14 +593,14 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-C5zNakSg.js",
+    "file": "assets/VseinstrumentiCase-CgzzouzJ.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-C-QDekqW.js"
+      "_CaseTestAccounting-8kZnxbsj.js"
     ],
     "css": [
       "assets/VseinstrumentiCase-Cng4yrxg.css"
