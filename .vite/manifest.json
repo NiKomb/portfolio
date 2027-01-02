@@ -1,6 +1,6 @@
 {
-  "_CaseTestAccounting-BX5fOlhQ.js": {
-    "file": "assets/CaseTestAccounting-BX5fOlhQ.js",
+  "_CaseTestAccounting-C-QDekqW.js": {
+    "file": "assets/CaseTestAccounting-C-QDekqW.js",
     "name": "CaseTestAccounting",
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
@@ -19,7 +19,7 @@
     "name": "rolldown-runtime"
   },
   "index.html": {
-    "file": "assets/index-CddUt2--.js",
+    "file": "assets/index-4wk5fGmE.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -45,13 +45,16 @@
       "assets/concept-xray-mobile-BJ6aTBpj.mp4",
       "assets/concept-xray-preview-Cg3kTXHy.mp4",
       "assets/concept-xray-poster-Do7teoGJ.webp",
-      "assets/concept-klubok-U1NqAcvg.mp4",
+      "assets/concept-klubok-gallery-D27uaT9y.mp4",
+      "assets/concept-klubok-mobile-9JD4xgVK.mp4",
       "assets/concept-klubok-preview-BE89PMeB.mp4",
       "assets/concept-klubok-poster-Dl2ccwXC.webp",
-      "assets/concept-lovi-B066XtDp.mp4",
+      "assets/concept-lovi-gallery-D2EYNbmN.mp4",
+      "assets/concept-lovi-mobile-B-TBPZEW.mp4",
       "assets/concept-lovi-preview-DZHZlyxM.mp4",
       "assets/concept-lovi-poster-DwtBsw3e.webp",
-      "assets/concept-myshares--VtJDuRS.mp4",
+      "assets/concept-myshares-gallery-D9Zsqzug.mp4",
+      "assets/concept-myshares-mobile-B9U3csJW.mp4",
       "assets/concept-myshares-preview-DxDzxNzp.mp4",
       "assets/concept-myshares-poster-BAZVqawU.webp",
       "assets/design30-shares-list-Bbpb6ZG3.png",
@@ -166,6 +169,14 @@
     "file": "assets/concept-filter-D1dt2tZn.png",
     "src": "src/data/screens/concept-filter.png"
   },
+  "src/data/screens/concept-klubok-gallery.mp4": {
+    "file": "assets/concept-klubok-gallery-D27uaT9y.mp4",
+    "src": "src/data/screens/concept-klubok-gallery.mp4"
+  },
+  "src/data/screens/concept-klubok-mobile.mp4": {
+    "file": "assets/concept-klubok-mobile-9JD4xgVK.mp4",
+    "src": "src/data/screens/concept-klubok-mobile.mp4"
+  },
   "src/data/screens/concept-klubok-poster.webp": {
     "file": "assets/concept-klubok-poster-Dl2ccwXC.webp",
     "src": "src/data/screens/concept-klubok-poster.webp"
@@ -174,9 +185,13 @@
     "file": "assets/concept-klubok-preview-BE89PMeB.mp4",
     "src": "src/data/screens/concept-klubok-preview.mp4"
   },
-  "src/data/screens/concept-klubok.mp4": {
-    "file": "assets/concept-klubok-U1NqAcvg.mp4",
-    "src": "src/data/screens/concept-klubok.mp4"
+  "src/data/screens/concept-lovi-gallery.mp4": {
+    "file": "assets/concept-lovi-gallery-D2EYNbmN.mp4",
+    "src": "src/data/screens/concept-lovi-gallery.mp4"
+  },
+  "src/data/screens/concept-lovi-mobile.mp4": {
+    "file": "assets/concept-lovi-mobile-B-TBPZEW.mp4",
+    "src": "src/data/screens/concept-lovi-mobile.mp4"
   },
   "src/data/screens/concept-lovi-poster.webp": {
     "file": "assets/concept-lovi-poster-DwtBsw3e.webp",
@@ -186,9 +201,13 @@
     "file": "assets/concept-lovi-preview-DZHZlyxM.mp4",
     "src": "src/data/screens/concept-lovi-preview.mp4"
   },
-  "src/data/screens/concept-lovi.mp4": {
-    "file": "assets/concept-lovi-B066XtDp.mp4",
-    "src": "src/data/screens/concept-lovi.mp4"
+  "src/data/screens/concept-myshares-gallery.mp4": {
+    "file": "assets/concept-myshares-gallery-D9Zsqzug.mp4",
+    "src": "src/data/screens/concept-myshares-gallery.mp4"
+  },
+  "src/data/screens/concept-myshares-mobile.mp4": {
+    "file": "assets/concept-myshares-mobile-B9U3csJW.mp4",
+    "src": "src/data/screens/concept-myshares-mobile.mp4"
   },
   "src/data/screens/concept-myshares-poster.webp": {
     "file": "assets/concept-myshares-poster-BAZVqawU.webp",
@@ -197,10 +216,6 @@
   "src/data/screens/concept-myshares-preview.mp4": {
     "file": "assets/concept-myshares-preview-DxDzxNzp.mp4",
     "src": "src/data/screens/concept-myshares-preview.mp4"
-  },
-  "src/data/screens/concept-myshares.mp4": {
-    "file": "assets/concept-myshares--VtJDuRS.mp4",
-    "src": "src/data/screens/concept-myshares.mp4"
   },
   "src/data/screens/concept-radio-preview.webp": {
     "file": "assets/concept-radio-preview-bG8VR2yP.webp",
@@ -540,7 +555,7 @@
     ]
   },
   "src/sections/BackgroundControls.tsx": {
-    "file": "assets/BackgroundControls-BA0k4poq.js",
+    "file": "assets/BackgroundControls-jSUeWXho.js",
     "name": "BackgroundControls",
     "src": "src/sections/BackgroundControls.tsx",
     "isDynamicEntry": true,
@@ -553,14 +568,14 @@
     ]
   },
   "src/sections/DnsCase.tsx": {
-    "file": "assets/DnsCase-CWRg8_hf.js",
+    "file": "assets/DnsCase-DRMpUUkF.js",
     "name": "DnsCase",
     "src": "src/sections/DnsCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-BX5fOlhQ.js"
+      "_CaseTestAccounting-C-QDekqW.js"
     ],
     "dynamicImports": [
       "src/effects/rocket-shot/ground-slam.ts"
@@ -578,14 +593,14 @@
     ]
   },
   "src/sections/VseinstrumentiCase.tsx": {
-    "file": "assets/VseinstrumentiCase-DS7tjP0N.js",
+    "file": "assets/VseinstrumentiCase-C5zNakSg.js",
     "name": "VseinstrumentiCase",
     "src": "src/sections/VseinstrumentiCase.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-XKyaHtl9.js",
       "index.html",
-      "_CaseTestAccounting-BX5fOlhQ.js"
+      "_CaseTestAccounting-C-QDekqW.js"
     ],
     "css": [
       "assets/VseinstrumentiCase-Cng4yrxg.css"
